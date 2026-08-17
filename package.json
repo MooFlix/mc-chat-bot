@@ -1,0 +1,12 @@
+{
+  "name": "mc-chat-bot",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "youtube-chat": "^1.2.1"
+  }
+}
